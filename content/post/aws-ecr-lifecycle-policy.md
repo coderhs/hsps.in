@@ -1,10 +1,10 @@
 ---
-title: "AWS ECR Lifecycle Policy"
+title: "AWS ECR Lifecycle Policy: Auto-Delete Old and Untagged Images"
 date: 2024-04-06T06:21:43-07:00
 lastmod: 2024-04-06T06:21:43-07:00
 draft: false
 keywords: ["space management", "aws cost management", "aws ecr", "aws", "ecr", "docker", "images", "repository", "cloud", "server admin", "server management"]
-description: "How delete old and unused images in AWS ECR."
+description: "Set up an ECR lifecycle policy to automatically delete untagged and old Docker images, test it with a dry run, and cut container registry storage costs."
 tags: ["aws", "ecr", "docker", "images", "repository", "cloud", "server admin", "server management"]
 categories: ["AWS", "ECR"]
 author: "Harisankar P S"

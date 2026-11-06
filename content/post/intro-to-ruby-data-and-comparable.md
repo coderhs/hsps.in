@@ -1,10 +1,10 @@
 ---
-title: "Ruby `Data` Class – A Convenient Way to Create Value Objects"
+title: "Ruby Data.define: Immutable Value Objects with Data and Comparable"
 date: 2025-06-02T11:50:45+05:30
 lastmod: 2025-06-02T11:50:45+05:30
 draft: false
 keywords: ["ruby", "core", "data", "comparable", "value objects", "immutable"]
-description: "Ruby `Data` Class – A Convenient Way to Create Value Objects. An Introduction to Ruby Data class and comparable module of Ruby. "
+description: "How Ruby's Data class (Data.define, Ruby 3.2+) creates immutable value objects, how it differs from Struct, and how to sort them with Comparable."
 tags: ["ruby", "core", "data", "comparable", "value objects", "immutable"]
 categories: ["ruby"]
 author: "Harisankar P S"

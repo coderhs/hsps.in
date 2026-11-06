@@ -1,0 +1,34 @@
+name: Build and deploy hsps.in
+
+on:
+  push:
+    branches: [master, main]
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: true   # pulls themes/even
+          fetch-depth: 0     # full history, needed for git-based lastmod
+
+      - uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: "0.152.2"
+          extended: true
+
+      - name: Build
+        run: hugo --minify --cleanDestinationDir
+
+      - name: Deploy to coderhs.github.io
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          deploy_key: ${{ secrets.ACTIONS_DEPLOY_KEY }}
+          external_repository: coderhs/coderhs.github.io
+          publish_branch: master
+          publish_dir: ./public
+          cname: hsps.in
+          force_orphan: false
+          commit_message: "Deploy ${{ github.sha }}"

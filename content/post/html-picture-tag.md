@@ -1,10 +1,10 @@
 ---
-title: "Mastering the HTML Picture Tag: Responsive Images, WebP, and AVIF"
+title: "HTML Picture Tag Explained: Responsive Images, WebP and AVIF"
 date: 2025-12-07T08:19:13+05:30
 lastmod: 2025-12-07T08:19:13+05:30
 draft: false
 keywords: ["HTML", "picture tag", "responsive images", "webp", "avif", "rails", "activestorage", "image optimization", "performance"]
-description: "Learn how to use the HTML picture tag for responsive images, art direction, and serving modern formats like WebP and AVIF. Includes a complete guide for Rails developers using ActiveStorage."
+description: "How the HTML picture tag works, with examples for WebP and AVIF fallbacks, responsive sizes and art direction, plus how to use it in Rails with ActiveStorage."
 tags: ["HTML", "picture tag", "responsive images", "webp", "avif", "rails", "ruby", "performance"]
 categories: ["HTML", "Rails", "Performance"]
 author: "Harisankar P S"

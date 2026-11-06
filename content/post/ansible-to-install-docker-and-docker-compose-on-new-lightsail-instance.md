@@ -1,10 +1,10 @@
 ---
-title: "Using Ansible to Install Docker and Docker Compose on New Lightsail Instance"
+title: "Install Docker and Docker Compose with Ansible (Ubuntu Playbook)"
 date: 2023-08-06T21:59:35-07:00
 lastmod: 2023-08-06T21:59:35-07:00
 draft: false
 keywords: ["ansible", "docker", "docker-compose", "playbook", "linux-admin", "ubuntu"]
-description: "An Ansible playbook that automates installing Docker and Docker Compose on a fresh AWS Lightsail Ubuntu instance, with inventory setup and SSH config."
+description: "A ready-to-use Ansible playbook to install Docker and Docker Compose on a fresh Ubuntu server, tested on AWS Lightsail, with inventory and SSH setup."
 tags: ["ansible", "docker", "docker-compose", "playbook", "linux-admin", "ubuntu"]
 categories: ["ansible"]
 author: "Harisankar P S"

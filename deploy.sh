@@ -6,7 +6,10 @@ set -e
 printf "\033[0;32mDeploying updates to GitHub...\033[0m\n"
 
 # Build the project.
-hugo # if using a theme, replace with `hugo -t <YOURTHEME>`
+# Remove the previous build (except the public/.git repo) so deleted or
+# renamed posts don't stay live. CNAME and ads.txt now live in static/.
+find public -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+hugo --minify
 
 # Go To Public folder
 cd public

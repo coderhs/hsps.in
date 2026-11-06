@@ -1,10 +1,10 @@
 ---
-title: "Amazing Emoji Keyboard in Linux"
+title: "Linux Emoji Keyboard Shortcut: macOS-Style Emoji Picker on KDE"
 date: 2022-08-01T18:59:18-07:00
 lastmod: 2022-08-01T18:59:18-07:00
 draft: false
 keywords: ["emoji", "keyboard", "KDE", "linux", "kubuntu", "splatmoji", "xdotool", "xsel", "rofi", "shortcut", "emoji keyboard"]
-description: "How to set up a macOS-style emoji keyboard on Linux KDE using Splatmoji, Rofi, and custom keyboard shortcuts for quick access."
+description: "Add a macOS-style emoji picker to Linux with a keyboard shortcut. Set up Splatmoji with Rofi on KDE/Kubuntu and insert emoji in any app."
 tags: ["emoji", "keyboard", "KDE", "linux", "kubuntu", "splatmoji", "xdotool", "xsel", "rofi", "shortcut", "emoji keyboard"]
 categories: []
 author: "Harisankar P S"

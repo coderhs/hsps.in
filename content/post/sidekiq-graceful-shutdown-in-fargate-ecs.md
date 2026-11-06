@@ -1,10 +1,10 @@
 ---
-title: "Sidekiq Graceful Shutdown in Fargate ECS"
+title: "Sidekiq Graceful Shutdown on ECS Fargate: Fix Lost Jobs with tini"
 date: 2023-07-30T00:10:21-07:00
 lastmod: 2023-07-30T00:10:21-07:00
 draft: false
 keywords: ["ecs", "fargate", "aws", "ruby", "sidekiq"]
-description: "Why Sidekiq loses jobs during ECS Fargate deployments and how to fix it using tini so SIGTERM reaches the worker process correctly."
+description: "Why Sidekiq jobs get lost during ECS Fargate deploys, and how running tini as PID 1 forwards SIGTERM so Sidekiq can shut down gracefully."
 tags: ["ecs", "fargate", "aws", "ruby", "sidekiq"]
 categories: ["ECS", "Sidekiq", "Fargate"]
 author: "Harisankar P S"

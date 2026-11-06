@@ -40,6 +40,11 @@
 <!-- Site Generator -->
 <meta name="generator" content="Hugo {{ .Site.Hugo.Version }} with theme even" />
 
+<!-- Keep thin tag/category listing pages out of the index, but let crawlers follow their links -->
+{{- if or (eq .Kind "taxonomy") (eq .Kind "term") }}
+<meta name="robots" content="noindex, follow" />
+{{- end }}
+
 <!-- Permalink & RSSlink -->
 <link rel="canonical" href="{{ .Permalink }}" />
 {{- with .OutputFormats.Get "RSS" }}

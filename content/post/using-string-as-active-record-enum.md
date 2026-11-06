@@ -1,10 +1,10 @@
 ---
-title: "Using String in Active Record(Rails) Enum"
+title: "Rails Enum with String Values: Store Strings Instead of Integers"
 date: 2022-05-31T20:10:36-07:00
 lastmod: 2022-05-31T20:10:36-07:00
 draft: false
 keywords: ["Rails", "ruby"]
-description: "How to use string values instead of integers with Active Record enums in Rails for more readable database queries and code."
+description: "How to make a Rails Active Record enum store strings instead of integers, with Rails 7+ and older syntax, so database values stay readable."
 tags: ["ruby", "rails"]
 categories: ["rails tips"]
 author: "Harisankar P S"
