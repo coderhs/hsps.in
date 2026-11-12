@@ -1,10 +1,10 @@
 ---
-title: "Remote Coding Using Tailscale and Code Server"
+title: "Code on Your Home Machine From Anywhere: Tailscale + code-server"
 date: 2022-07-03T13:52:46-07:00
 lastmod: 2022-07-03T13:52:46-07:00
 draft: false
 keywords: ["Remote Development", "shell", "programming", "vs-code"]
-description: "Set up remote development using Tailscale VPN and code-server to access VS Code on your home machine from any tablet or phone."
+description: "Run VS Code in the browser with code-server and reach it securely over Tailscale, so you can code on your home machine from a tablet, phone or any laptop. Includes alternatives."
 tags: []
 categories: ["remote", "homelab", "dev", "vscode"]
 author: "Harisankar P S"

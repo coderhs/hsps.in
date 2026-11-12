@@ -1,10 +1,10 @@
 ---
-title: "HTOP for GPU in Linux"
+title: "htop for GPU on Linux: nvtop, gpustat, intel_gpu_top, radeontop"
 date: 2022-06-12T17:02:57-07:00
 lastmod: 2022-06-12T17:02:57-07:00
 draft: false
 keywords: ["linux", "GPU", "gaming", "benchmarking"]
-description: "GPU monitoring tools for Linux: nvtop and gpustat for NVIDIA, intel_gpu_top for Intel, and radeontop for AMD graphics cards."
+description: "The closest thing to htop for your GPU on Linux: nvtop and gpustat for NVIDIA, intel_gpu_top for Intel and radeontop for AMD, tested on Ubuntu and Debian."
 tags: ["til", "Linux", "command"]
 categories: ["linux"]
 author: "Harisankar P S"

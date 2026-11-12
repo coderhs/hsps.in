@@ -1,10 +1,10 @@
 ---
-title: "Handle SSH Idle Connections Freezing shell or Getting Disconnected"
+title: "Fix SSH Freezing and Idle Timeouts with ServerAliveInterval"
 date: 2024-04-04T03:13:24+05:30
 lastmod: 2024-04-04T03:13:24+05:30
 draft: false
 keywords: ["linux", "shell", "ssh", "terminal", "remote"]
-description: "How to prevent your ssh to a remote server does not idle, timeout or freeze."
+description: "SSH session freezes or drops after sitting idle? One line in ~/.ssh/config, ServerAliveInterval 30, keeps connections alive for days. Here is where to add it."
 tags: ["linux", "shell", "ssh", "terminal", "remote"]
 categories: ["SSH"]
 author: "Harisankar P S"

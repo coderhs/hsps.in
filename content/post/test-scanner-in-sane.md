@@ -1,10 +1,10 @@
 ---
-title: "Test Scanner (scanner emulator) in SANE - Linux"
+title: "SANE Test Scanner on Linux: Develop Without a Physical Scanner"
 date: 2024-10-04T02:11:12-07:00
 lastmod: 2024-10-04T02:11:12-07:00
 draft: false
 keywords: ["linux", "saned", "scanner"]
-description: "How to enable the SANE test scanner emulator on Linux for development and testing without a physical scanner device."
+description: "Enable SANE's built-in test backend on Linux by uncommenting one line in /etc/sane.d/dll.conf, and get a virtual scanner for developing and testing scanning apps."
 tags: ["linux", "saned", "scanner"]
 categories: ["linux"]
 author: "Harisankar P S"

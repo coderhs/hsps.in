@@ -1,10 +1,10 @@
 ---
-title: "Tailscale for Single User Single Host"
+title: "Tailscale With One Computer: Remote SSH, VS Code and Files"
 date: 2025-01-08T18:55:49+05:30
 lastmod: 2025-01-08T18:55:49+05:30
 draft: false
 keywords: ["tailscale", "linux", "programming", "productivity", "single-host"]
-description: "How tailscale can be useful for a person with a single computer"
+description: "How I use Tailscale with a single home machine: SSH in from my phone, code in VS Code (code-server) from a tablet and grab files with File Browser."
 tags: ["tailscale", "linux", "programming", "productivity", "single-host"]
 categories: ["tailscale", "productivity"]
 author: "Harisankar P S"
