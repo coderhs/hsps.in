@@ -1,7 +1,7 @@
 ---
 title: "ramchk: A Terminal Tool That Tells You What to Quit to Free RAM"
 date: 2026-11-29T12:00:00+05:30
-lastmod: 2026-11-29T12:00:00+05:30
+lastmod: 2026-11-30T07:30:00+05:30
 draft: false
 keywords: ["ramchk", "rust", "macOS", "memory", "RAM", "htop", "ratatui", "homebrew", "command line"]
 description: "htop lists processes; I wanted to know which apps to quit to get RAM back. So I built ramchk in Rust: grouped by app, measured like Activity Monitor, with a kill plan."
@@ -64,6 +64,10 @@ To free 4.0 GB, quit:
 ```
 
 Running `ramchk` with no arguments opens an interactive view (built with [ratatui](https://ratatui.rs)). It shows memory gauges, the app list, a panel with the selected app's processes and a "free up RAM" suggestion. Press `x` or `k` to quit the selected app, `Enter` to expand it into its processes, `/` to filter, `s` to change the sort and `g` to switch between grouped and per-process views.
+
+![ramchk's interactive view: apps grouped and sorted by memory, Google Chrome expanded into its processes, with the selected process and a list of what to quit on the right](/images/ramchk/ramchk-tui.png)
+
+*The interactive view, shown here with sample data.*
 
 ## Install
 
